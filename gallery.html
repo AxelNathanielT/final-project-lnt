@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Gallery - Praetorian</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="fixed left-0 top-0 h-full w-64 bg-white shadow-lg z-50">
+        <div class="p-6">
+            <div class="flex items-center gap-2 mb-8">
+                <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center">
+                    <span class="text-white font-bold">P</span>
+                </div>
+                <div>
+                    <div class="text-xl font-bold text-gray-800">Praetorian</div>
+                    <div class="text-xs text-gray-500">CONSUMER PORTAL</div>
+                </div>
+            </div>
+            
+            <nav class="space-y-2">
+                <a href="gallery.html" class="flex items-center gap-3 px-4 py-3 bg-blue-50 text-blue-600 rounded-lg">
+                    <i class="fas fa-th-large"></i>
+                    <span>Product Gallery</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-gray-600 hover:bg-gray-50 rounded-lg">
+                    <i class="fas fa-shopping-bag"></i>
+                    <div class="flex items-center justify-between flex-1">
+                        <span>My Orders</span>
+                        <span class="bg-blue-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </div>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-gray-600 hover:bg-gray-50 rounded-lg">
+                    <i class="fas fa-heart"></i>
+                    <span>Wishlist</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-gray-600 hover:bg-gray-50 rounded-lg">
+                    <i class="fas fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-gray-600 hover:bg-gray-50 rounded-lg">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="absolute bottom-8 left-6 right-6">
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
+                    <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center text-white font-semibold">
+                        AP
+                    </div>
+                    <div class="flex-1">
+                        <div class="font-semibold text-sm text-gray-800">Alex Praetorian</div>
+                        <div class="text-xs text-gray-500"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="254449405d0b55654048444c490b464a48">[email&#160;protected]</a></div>
+                    </div>
+                    <button class="text-gray-400 hover:text-gray-600">
+                        <i class="fas fa-ellipsis-v"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="ml-64">
+        <!-- Top Navigation -->
+        <header class="bg-white shadow-sm sticky top-0 z-40">
+            <div class="flex items-center justify-between px-8 py-4">
+                <div class="flex items-center gap-4 flex-1">
+                    <div class="relative flex-1 max-w-xl">
+                        <input type="text" placeholder="Search for products, categories..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 hover:bg-gray-100 rounded-lg relative">
+                        <i class="fas fa-bell text-gray-600"></i>
+                        <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+                    </button>
+                    <button class="flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="font-semibold">$240.00</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Gallery Content -->
+        <main class="p-8">
+            <!-- Featured Banner -->
+            <div class="mb-8 bg-gradient-to-r from-gray-900 to-gray-700 rounded-2xl overflow-hidden relative h-80">
+                <div class="absolute inset-0 bg-black opacity-20"></div>
+                <div class="relative z-10 p-12 h-full flex flex-col justify-center">
+                    <span class="inline-block px-3 py-1 bg-blue-600 text-white text-xs font-semibold rounded-full mb-4 w-fit">
+                        NEW RELEASE
+                    </span>
+                    <h1 class="text-5xl font-bold text-white mb-4">Sentinel X1 System</h1>
+                    <p class="text-xl text-gray-200 mb-6 max-w-2xl">
+                        Next-generation home security featuring AI-driven threat detection and seamless integration with your Praetorian ecosystem.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 flex items-center gap-2">
+                            View Details
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="px-6 py-3 bg-white bg-opacity-20 backdrop-blur text-white rounded-lg font-semibold hover:bg-opacity-30">
+                            Add to Wishlist
+                        </button>
+                    </div>
+                </div>
+                <div class="absolute right-12 top-1/2 transform -translate-y-1/2 opacity-20">
+                    <i class="fas fa-shield-alt text-white text-9xl"></i>
+                </div>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">Popular Products</h2>
+                <div class="flex gap-4">
+                    <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option>All Categories</option>
+                        <option>Electronics</option>
+                        <option>Security</option>
+                        <option>Audio</option>
+                        <option>Smart Home</option>
+                    </select>
+                    <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option>Sort By: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative bg-gray-100 h-48 flex items-center justify-center">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:bg-red-50 hover:text-red-600">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <span class="absolute top-3 left-3 px-3 py-1 bg-blue-600 text-white text-xs font-semibold rounded-full">
+                            PREMIUM
+                        </span>
+                        <i class="fas fa-headphones text-6xl text-gray-400"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 mb-1">Tactical Audio X7</h3>
+                        <p class="text-sm text-gray-500 mb-3">Premium noise-cancelling</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-2xl font-bold text-gray-800">$299.00</span>
+                            <div class="flex items-center gap-1">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-sm text-gray-600">4.8</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="flex-1 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative bg-gray-100 h-48 flex items-center justify-center">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:bg-red-50 hover:text-red-600">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <i class="fas fa-binoculars text-6xl text-gray-400"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 mb-1">Aero Scout v2</h3>
+                        <p class="text-sm text-gray-500 mb-3">Long-range surveillance</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-2xl font-bold text-gray-800">$1,249.00</span>
+                            <div class="flex items-center gap-1">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-sm text-gray-600">4.9</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="flex-1 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative bg-gray-100 h-48 flex items-center justify-center">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center text-red-600 hover:bg-red-50">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <i class="fas fa-watch text-6xl text-gray-400"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 mb-1">Guardian Link</h3>
+                        <p class="text-sm text-gray-500 mb-3">Biometric smartwatch</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-2xl font-bold text-gray-800">$149.00</span>
+                            <div class="flex items-center gap-1">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-sm text-gray-600">4.7</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="flex-1 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative bg-gray-100 h-48 flex items-center justify-center">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:bg-red-50 hover:text-red-600">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <span class="absolute top-3 left-3 px-3 py-1 bg-red-600 text-white text-xs font-semibold rounded-full">
+                            SALE 25%
+                        </span>
+                        <i class="fas fa-eye text-6xl text-gray-400"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 mb-1">Eye-in-Sky Cam</h3>
+                        <p class="text-sm text-gray-500 mb-3">360° security surveillance</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div>
+                                <span class="text-2xl font-bold text-gray-800">$159.00</span>
+                                <span class="text-sm text-gray-400 line-through ml-2">$212.00</span>
+                            </div>
+                            <div class="flex items-center gap-1">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-sm text-gray-600">4.6</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="flex-1 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative bg-gray-100 h-48 flex items-center justify-center">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:bg-red-50 hover:text-red-600">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <i class="fas fa-tablet-alt text-6xl text-gray-400"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 mb-1">Control Pad Pro</h3>
+                        <p class="text-sm text-gray-500 mb-3">Centralized home control</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-2xl font-bold text-gray-800">$499.00</span>
+                            <div class="flex items-center gap-1">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-sm text-gray-600">4.9</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="flex-1 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative bg-gray-100 h-48 flex items-center justify-center">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center hover:bg-red-50 hover:text-red-600">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <i class="fas fa-door-closed text-6xl text-gray-400"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 mb-1">Fortress Lock</h3>
+                        <p class="text-sm text-gray-500 mb-3">Biometric smart door lock</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-2xl font-bold text-gray-800">$220.00</span>
+                            <div class="flex items-center gap-1">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <span class="text-sm text-gray-600">4.8</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="flex-1 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex items-center justify-center mt-12 gap-2">
+                <button class="px-3 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-gray-600">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="px-4 py-2 bg-blue-600 text-white rounded-lg">1</button>
+                <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-gray-600">2</button>
+                <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-gray-600">3</button>
+                <button class="px-3 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-gray-600">...</button>
+                <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-gray-600">8</button>
+                <button class="px-3 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-gray-600">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white mt-16 py-8">
+            <div class="container mx-auto px-8 text-center">
+                <p class="text-gray-400 text-sm">&copy; 2023 Praetorian Security Solutions. All rights
